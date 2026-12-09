@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ***
 
+## 1.8.1
+Release date - Dec 9th, 2026
+
+### Changed
++ DAVAMS-1067: Rebrand Billink logo
+
+***
+
 ## 1.8.0
 Release date - Apr 9th, 2026
 
